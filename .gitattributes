@@ -1,0 +1,8 @@
+# Text files are stored with LF in git and checked out with the platform's line ending,
+# so Windows and Linux users do not produce whole-file line-ending diffs.
+* text=auto
+
+# Query and script files keep LF everywhere (log tools and shells read them as is).
+*.spl text eol=lf
+*.sql text eol=lf
+*.sh  text eol=lf

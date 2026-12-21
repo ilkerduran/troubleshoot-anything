@@ -1,0 +1,14 @@
+``` TEMPLATE | errors | Error count per hour vs the same hour one week earlier
+    Parameters: <index>, <sourcetype>, <error_filter> = e.g. log_level=ERROR
+    Suggested time range: any; the search sets its own two windows (last 24 hours and the same 24 hours one week earlier) and reads only those.
+    Time zone: hour_slot is shown in the Splunk profile's time zone; use UTC or name the zone in the result.
+    Source: own (format example of the troubleshoot-anything kit)
+    Status: untested ```
+index=<index> sourcetype=<sourcetype> <error_filter> ((earliest=-24h@h latest=now) OR (earliest=-8d@h latest=-7d@h))
+| eval window=if(_time >= relative_time(now(), "-24h@h"), "current", "week_before")
+| eval hour_slot=if(window="week_before", _time + 7*86400, _time)
+| bin hour_slot span=1h
+| chart count OVER hour_slot BY window
+| fillnull value=0 current week_before
+| eval change_pct=if(week_before > 0, round((current - week_before) / week_before * 100, 1), null())
+| eval hour_slot=strftime(hour_slot, "%Y-%m-%d %H:00")

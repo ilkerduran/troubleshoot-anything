@@ -1,0 +1,10 @@
+| tstats count WHERE index=* TERM(<search_term>) BY index, sourcetype, host
+| stats sum(count) AS events, dc(host) AS hosts, values(host) AS sample_hosts BY index, sourcetype
+| eval sample_hosts=mvindex(sample_hosts, 0, 4)
+| sort - events
+``` TEMPLATE | discovery | Where does data for a pattern live: index, sourcetype, hosts
+    Parameters: <search_term> = a token that appears in the events (no spaces; TERM needs whole tokens)
+    Suggested time range: last 24 hours.
+    Source: own (format example of the troubleshoot-anything kit)
+    Status: untested
+    Header at the END because the search starts with a pipe. ```

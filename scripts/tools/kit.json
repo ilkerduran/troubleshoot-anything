@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "monitoring_tools": [],
+  "database_engines": [],
+  "search_folders": ["docs", "incidents", "queries"],
+  "automation": {
+    "search_limit": 12,
+    "context_limit": 8,
+    "stale_days": 30
+  },
+  "data_policy": {
+    "flag_ip_addresses": true,
+    "blocked_terms": []
+  }
+}

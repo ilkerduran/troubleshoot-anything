@@ -1,0 +1,12 @@
+``` TEMPLATE | tracing | Chronological events of one request ID across components
+    Parameters: <index> (or a list of indexes), <id> = correlation / request ID (placeholder, never a real ID in the library)
+    Suggested time range: the hour around the reported time.
+    TERM() needs the ID as one whole token; if it contains spaces or breakers such as "/" use "<id>" without TERM.
+    head 5000 stops a runaway search for a very frequent ID and keeps the newest events; exactly 5000 rows means the result is cut, narrow the time range.
+    Source: own (format example of the troubleshoot-anything kit)
+    Status: untested ```
+index=<index> TERM("<id>")
+| head 5000
+| eval message=substr(_raw, 1, 300)
+| table _time, index, sourcetype, host, message
+| sort 0 _time

@@ -1,0 +1,19 @@
+# inbox/ is a local drop folder for raw files; only its README is versioned.
+inbox/*
+!inbox/README.md
+
+# Incident folders (incidents/<YYYY>/<case>/): logs/ holds query results and exports (may be unredacted).
+incidents/*/*/logs/
+
+# Incident folders: outbox/ holds drafts and sent texts of messages (person-specific).
+incidents/*/*/outbox/
+
+# Top-level outbox/: drafts that span several incidents (status summaries), person-specific.
+/outbox/
+
+# Raw downloads and script output.
+scripts/cache/
+scripts/logs/
+
+# Local Python caches for the optional kit tools.
+scripts/tools/**/__pycache__/
