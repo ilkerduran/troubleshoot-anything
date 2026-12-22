@@ -1,8 +1,8 @@
-# Prompts: ready commands for the agent
+# Some Awesome Prompts
 
 Copy a prompt, replace the `<...>` parts and give it to the agent in the repository. The agent already knows the rules from `AGENTS.md`. Use the index to open one prompt at a time. The prompts only name the task and the steps that are easy to forget. Write them in any language; files stay in the repository language.
 
-`kit.py` in a prompt means `scripts/tools/kit.py` run with the Python command of the OS: `python3` on macOS and Linux, `py -3` on Windows ([development](wiki/development.md)).
+`kit.py` in a prompt means `scripts/tools/kit.py` run with the Python command of the OS: `python3` on macOS and Linux, `py -3` on Windows ([development](docs/wiki/development.md)).
 
 Use plain text with any agent. If you adapt a prompt into a shortcut or saved instruction, keep this page as the source and note the local copy beside the prompt.
 
@@ -38,14 +38,14 @@ Use plain text with any agent. If you adapt a prompt into a shortcut or saved in
 Start the project
 ```
 
-Use the [setup procedure](wiki/method/setup.md). If your agent needs a pointer, say `Read AGENTS.md and start the project.` Repeat to resume or review.
+Use the [setup procedure](docs/wiki/method/setup.md). If your agent needs a pointer, say `Read AGENTS.md and start the project.` Repeat to resume or review.
 
 ### Add or update a component
 ```text
 Add or update <component or source>. Follow the component section in docs/wiki/method/setup.md. Reuse existing information, ask only for gaps, preserve local records and verify the result.
 ```
 
-For example, say “We now use a new monitoring tool” or “Switch this workspace to Solo”. The [component guide](wiki/method/setup.md#add-or-update-a-component) lists the owner of each fact.
+For example, say “We now use a new monitoring tool” or “Switch this workspace to Solo”. The [component guide](docs/wiki/method/setup.md#add-or-update-a-component) lists the owner of each fact.
 
 ## Daily
 
@@ -161,4 +161,4 @@ A newer troubleshoot-anything kit is at <path or link>, version <X.Y>. Find our 
 ```
 
 ## Related
-- [Working method](wiki/method/working-method.md), [Incidents](wiki/method/incidents.md), [Continuity](wiki/method/continuity.md)
+- [Working method](docs/wiki/method/working-method.md), [Incidents](docs/wiki/method/incidents.md), [Continuity](docs/wiki/method/continuity.md)

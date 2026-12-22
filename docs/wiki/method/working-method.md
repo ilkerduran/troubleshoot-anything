@@ -48,4 +48,4 @@ Rules:
 - **Check which side is live** before concluding from a load-balanced or blue/green pool.
 
 ## Related
-- [Incidents](incidents.md), [Error memory](error-memory.md), [Source reliability](source-reliability.md), [Lessons learned (method)](lessons-learned.md), [Prompts](../../prompts.md)
+- [Incidents](incidents.md), [Error memory](error-memory.md), [Source reliability](source-reliability.md), [Lessons learned (method)](lessons-learned.md), [Prompts](../../../PROMPTS.md)

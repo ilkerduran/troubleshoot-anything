@@ -15,7 +15,7 @@ Use the same words to continue later. A system name or alias is enough to get st
 ## What is in the kit
 - **Agent rules** ([AGENTS.md](AGENTS.md)): reading order, working method, data handling, what the agent may and may not do.
 - **Method pages** ([docs/wiki/method/](docs/wiki/method/)): how incidents, error memory, sources, monitoring queries, SQL, communication and continuity work. These pages are generic and stay true in any project.
-- **AI prompts** ([docs/prompts.md](docs/prompts.md)): ready commands grouped by phase (setup, daily, incident, knowledge, maintenance), such as "Open an incident", "Mitigate now", "Process the inbox" and "Close an incident". They are a general, agent-neutral framework in plain text; each team can convert them into the format its agent uses (slash commands, skills, custom instructions, saved prompts).
+- **AI prompts** ([PROMPTS.md](PROMPTS.md)): ready commands grouped by phase (setup, daily, incident, knowledge, maintenance), such as "Open an incident", "Mitigate now", "Process the inbox" and "Close an incident". They are a general, agent-neutral framework in plain text; each team can convert them into the format its agent uses (slash commands, skills, custom instructions, saved prompts).
 - **Project pages to fill in** ([docs/wiki/](docs/wiki/), [docs/reference/](docs/reference/)): overview, architecture, playbook, known issues, glossary, environments, applications, servers, databases, who to ask. They start as stubs. Keep the reference column headers: the tools read them by name ([reference catalog](docs/reference/README.md)).
 - **Templates**: incident document set ([incidents/_template/](incidents/_template/)), error entry ([docs/errors.md](docs/errors.md)), [decision entry](docs/wiki/method/continuity.md#decision-entry), monitoring and SQL query headers.
 
@@ -51,7 +51,7 @@ On Windows use `py -3` instead of `python3` ([why](docs/wiki/development.md)). T
 1. Open a private copy and say **Start the project**. For an existing repository, preserve local instructions, indexes and records. Review overlapping files before copying anything.
 2. Give the system a name or safe alias. Add a description if known. **Team** is the default. Say **Solo** to work alone. Offer existing documents if useful, or skip them.
 3. Review the short plan and confirm private storage before saving real project information. The agent prepares missing items, records your choices and checks readiness. Unknowns can wait.
-4. Describe your first problem. Later, ask to [add or update a component](docs/prompts.md#add-or-update-a-component), import approved documents or run a setup review. To upgrade an existing copy follow [the release steps](CHANGELOG.md#upgrading-an-existing-copy).
+4. Describe your first problem. Later, ask to [add or update a component](PROMPTS.md#add-or-update-a-component), import approved documents or run a setup review. To upgrade an existing copy follow [the release steps](CHANGELOG.md#upgrading-an-existing-copy).
 
 Keep personal preferences in each person's agent configuration.
 
@@ -66,7 +66,7 @@ One person can use a single checkout and the existing prompts. When several peop
 | `.gitignore`, `.gitattributes` | Local-only folders; line-ending normalisation (LF in git) | yes |
 | `CHANGELOG.md` | Kit versions and what changed; in your copy, note which kit version you started from | yes |
 | `docs/index.md` | Entry point: links to every page | yes |
-| `docs/prompts.md` | Ready AI prompts by phase (setup, daily, incident, knowledge, maintenance); generic, convertible to any agent's format | yes |
+| `PROMPTS.md` | Ready AI prompts by phase (setup, daily, incident, knowledge, maintenance); generic, convertible to any agent's format | yes |
 | `docs/errors.md` | Searchable index by cause with links to evidence and recurrences | yes |
 | `docs/wiki/method/` | Generic method pages (the part of the kit you normally do not change) | yes |
 | `docs/wiki/` | Project pages: overview, architecture, troubleshooting playbook, monitoring, known issues, lessons learned, decisions, handoff, pending work, sources, log | yes |

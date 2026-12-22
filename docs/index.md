@@ -3,7 +3,7 @@
 Use the matching section only. [Kit guide](../README.md) · [Task routing](../AGENTS.md) · [Resume work](wiki/handoff.md) · [Open items](wiki/pending-work.md#open) · [Wiki entry point](wiki/index.md).
 
 ## Prompts
-- [Prompts](prompts.md): ready commands for the agent, grouped by phase (setup, daily, incident, knowledge, maintenance).
+- [Prompts](../PROMPTS.md): ready commands for the agent, grouped by phase (setup, daily, incident, knowledge, maintenance).
 
 ## Method (generic, how the work is done)
 - [Start the project](wiki/method/setup.md) covers first use, resumption, importing existing documentation and adding components.

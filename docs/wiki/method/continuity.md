@@ -62,4 +62,4 @@ Keep immediate action records and [error capture](error-memory.md) independent o
 Search across all years and archives for this task. Report and fix what is mechanical: broken links, pages missing from the index, orphan pages, contradictions between pages, stale claims, open questions that piled up, queries still `untested` with a result file in `logs/`, incidents whose status does not match `pending-work.md`, personal data or secrets in files.
 
 ## Related
-- [Prompts](../../prompts.md), [Communication](communication.md)
+- [Prompts](../../../PROMPTS.md), [Communication](communication.md)

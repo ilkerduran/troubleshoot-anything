@@ -7,7 +7,7 @@ Discuss without file access or edits unless facts need checking. For project wor
 
 - Tools first: with Python 3.9+ run `kit.py search "<terms>" --limit 5` or `kit.py context <incident-id>` (command per OS in docs/wiki/development.md) before opening files, then open only the hits.
 - Open the section named in the table, not the whole page. Read further only when that section points there or leaves a gap.
-- Skip unless the task needs it: `LICENSE`; `docs/prompts.md` (prompts for people); `scripts/tools/kit.json` (config work only); `scripts/tools/test_kit.py` and `scripts/tools/modules/` (tool changes only); `CHANGELOG.md` beyond its first lines and the release being adopted; `docs/wiki/log.md` beyond the latest entries; closed incidents (use the year index); raw `inbox/` and `logs/` files outside the current case.
+- Skip unless the task needs it: `LICENSE`; `PROMPTS.md` (prompts for people); `scripts/tools/kit.json` (config work only); `scripts/tools/test_kit.py` and `scripts/tools/modules/` (tool changes only); `CHANGELOG.md` beyond its first lines and the release being adopted; `docs/wiki/log.md` beyond the latest entries; closed incidents (use the year index); raw `inbox/` and `logs/` files outside the current case.
 
 | Task | Start with (methods under docs/wiki/method/) |
 | --- | --- |

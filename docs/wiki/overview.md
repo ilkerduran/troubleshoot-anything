@@ -2,7 +2,7 @@
 
 Last updated: YYYY-MM-DD
 
-> Use [Start the project](../prompts.md#start-the-project). Keep this page to one screen.
+> Use [Start the project](../../PROMPTS.md#start-the-project). Keep this page to one screen.
 
 ## System
 <System name or alias>
