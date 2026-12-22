@@ -11,7 +11,7 @@ Create `incidents/YYYY/YYYY-MM-DD-<short-slug>/` on the first turn of a real inc
 | [Open_Questions.md](_template/Open_Questions.md) | A question needs an answer from someone else. |
 | [Solution.md](_template/Solution.md) | A Standard or Major case has a fix at closure. Quick cases record it in the README. |
 | `queries/monitoring/` or `queries/sql/` | Create the relevant branch for its first saved query. Number across both branches. |
-| `logs/` | First local result or export. Git ignores this directory. |
+| `logs/` | Always: created empty together with the README, so the user can drop results and exports at once. Git ignores this directory. |
 | `outbox/` | First local draft. Git ignores this directory. |
 
 Link only to existing versioned files. Store each [query](../queries/README.md) as a file, for example `queries/monitoring/01_errors.spl` then `queries/sql/02_orders.sql`.
